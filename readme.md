@@ -478,6 +478,7 @@ A product manager is a professional role that is responsible for the development
 - [PM-Skills](https://github.com/product-on-purpose/pm-skills?from=awesome-product-manager&utm_source=awesome-product-manager) - A library of 68 plug-and-play product management agent skills for AI agents, with 6 sub-agents, 12 workflows, and 200+ sample outputs, following the agentskills.io specification.
 - [product-manager-skills](https://github.com/Digidai/product-manager-skills?from=awesome-product-manager&utm_source=awesome-product-manager) - Senior PM agent with 6 knowledge domains, 12 templates, and 30+ frameworks. Covers discovery, strategy, delivery, SaaS metrics, career coaching, and AI product craft.
 - [PM Mapped](https://pmmapped.com/?from=awesome-product-manager&utm_source=awesome-product-manager) - A visual map of 156 PM frameworks with free interactive tools (RICE, North Star, Four Big Risks) and plain-English guides.
+- [FreeAssess](https://freeassess.com/?from=awesome-product-manager&utm_source=awesome-product-manager) - Free tool for scoring and prioritizing with a team: ICE, RICE, WSJF, MoSCoW, Kano and 14 more templates or your own formulas; participants join by link or short code without signing up, and results form live.
 
 #### Customer Journey Map
 
