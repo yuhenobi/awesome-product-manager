@@ -543,6 +543,7 @@ A product manager is a professional role that is responsible for the development
 - [SEMrush](https://www.semrush.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Calven](https://calven.ai/?from=awesome-product-manager&utm_source=awesome-product-manager) - AI product marketing platform: competitive intelligence, win/loss, ICP, personas, positioning and messaging, kept current by agents.
 - [Vaneform](https://vaneform.com/?from=awesome-product-manager&utm_source=awesome-product-manager) - Compare estimated monthly visits, traffic sources and top countries for competing websites.
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit brand diagnosis, subreddit rule pre-checks, logged-out visibility verification, and OpenAPI 3.1 REST API for product marketing teams.
 
 #### A/B testing
 
