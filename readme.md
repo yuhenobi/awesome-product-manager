@@ -552,6 +552,7 @@ A product manager is a professional role that is responsible for the development
 - [Optimizely](https://www.optimizely.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Google Optimize](https://marketingplatform.google.com/about/optimize/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Klinky](https://klinky.io/?from=awesome-product-manager&utm_source=awesome-product-manager)
+- [SpokesX Hook & Creative A/B Test Matrix Planner](https://www.spokesx.com/tools/ai-video-hook-ab-test-matrix-planner?from=awesome-product-manager&utm_source=awesome-product-manager) - Free browser-only experiment matrix and sample-budget planner for testing video hooks, messaging angles and CTAs without signing up.
 
 #### Newsletters
 
