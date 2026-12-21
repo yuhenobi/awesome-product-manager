@@ -445,7 +445,7 @@ A product manager is a professional role that is responsible for the development
 - [TOOLBOXTOOLBOX](https://www.toolboxtoolbox.com/) - A curated list of the best business, design, and organisational change toolboxes built by some of the most influential companies, institutions and thinkers.
 - [Product Design Database](https://www.uxdatabase.io/product-database) - Free database of curated products so you can focus on what really matters. Discover the best tools, methodologies, plugins and learning resources.
 - [AI PM Interview Prep](https://github.com/landedjobs/ai-pm-interview-prep) - 131 AI product manager interview questions, 10 frameworks, and worked case answers. Landed.
-- [AIOFF](https://www.aioff.dev/en/products) - Product design case studies in English and Chinese with exercises on how specific features work and how to implement them.
+- [AIOFF](https://www.aioff.dev/en/products?from=awesome-product-manager&utm_source=awesome-product-manager) - Product design case studies in English and Chinese with exercises on how specific features work and how to implement them.
 
 ## Conferences
 
