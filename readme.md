@@ -26,19 +26,19 @@ A product manager is a professional role that is responsible for the development
     - [Mindmaps](#mindmaps)
     - [Wireframes](#wireframes)
     - [Prototyping](#prototyping)
-  - [Hypothesis testing](#рypothesis-testing)
+  - [Hypothesis testing](#hypothesis-testing)
   - [Web](#web)
     - [Analytics](#analytics)
     - [Leads](#leads)
     - [Competitor research](#competitor-research)
-    - [A/B testing](#a/b-testing)
+    - [A/B testing](#ab-testing)
     - [Newsletters](#newsletters)
   - [Calls](#calls)
   - [Researches](#researches)
   - [Tasks and projects](#tasks-and-projects)
   - [Notepads](#notepads)
   - [Customer support](#customer-support)
-- [Contributing](#contributing)
+- [Contributing](contributing.md)
 - [License](#license)
 
 ## Courses
@@ -581,8 +581,8 @@ A product manager is a professional role that is responsible for the development
 - [Jira](https://www.atlassian.com/software/jira/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Basecamp](https://basecamphq.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Redmine](https://www.redmine.org/?from=awesome-product-manager&utm_source=awesome-product-manager)
-- [Asana](httpss://asana.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
-- [Trello](httpss://trello.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
+- [Asana](https://asana.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
+- [Trello](https://trello.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Yandex.Tracker](https://yandex.ru/tracker/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Opitor Weekly Status Update Template](https://opitor.com/tools/weekly-status-update-template?from=awesome-product-manager&utm_source=awesome-product-manager) - Free browser template for a weekly update to a manager, client or the company: done, in progress with finish dates, blocked and by whom, next week and risks.
 
