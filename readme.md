@@ -545,6 +545,7 @@ A product manager is a professional role that is responsible for the development
 - [SEMrush](https://www.semrush.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Calven](https://calven.ai/?from=awesome-product-manager&utm_source=awesome-product-manager) - AI product marketing platform: competitive intelligence, win/loss, ICP, personas, positioning and messaging, kept current by agents.
 - [Vaneform](https://vaneform.com/?from=awesome-product-manager&utm_source=awesome-product-manager) - Compare estimated monthly visits, traffic sources and top countries for competing websites.
+- [ProfitSearcher](https://www.profitsearcher.com/en?from=awesome-product-manager&utm_source=awesome-product-manager) - Compare free plan limits across software products and check them against the original pricing pages.
 
 #### A/B testing
 
