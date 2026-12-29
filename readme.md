@@ -511,6 +511,7 @@ A product manager is a professional role that is responsible for the development
 - [AppScreen](https://appscreen.pro/?from=awesome-product-manager&utm_source=awesome-product-manager) - Browser editor for App Store and Google Play screenshots: phone frames, captions and backgrounds on one canvas, exported at store sizes, for launch and listing mockups.
 - [Kite](https://kite.new/?from=awesome-product-manager&utm_source=awesome-product-manager) - Collaborative design and prototyping tool where AI agents (Claude, ChatGPT, Cursor, Codex) and the team edit the same file; free plan.
 - [Kling AI](https://kling.ai/?from=awesome-product-manager&utm_source=awesome-product-manager) - Generative AI video and image platform with a remote MCP server where product teams and AI agents turn wireframes, UI screenshots and scripts into prototype and launch videos.
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free desktop interface design tool with .fig compatibility, where an AI coding agent can edit the same file through a built-in MCP server.
 
 ### Hypothesis testing
 
