@@ -446,6 +446,7 @@ A product manager is a professional role that is responsible for the development
 - [Product Design Database](https://www.uxdatabase.io/product-database) - Free database of curated products so you can focus on what really matters. Discover the best tools, methodologies, plugins and learning resources.
 - [AI PM Interview Prep](https://github.com/landedjobs/ai-pm-interview-prep) - 131 AI product manager interview questions, 10 frameworks, and worked case answers. Landed.
 - [AIOFF](https://www.aioff.dev/en/products?from=awesome-product-manager&utm_source=awesome-product-manager) - Product design case studies in English and Chinese with exercises on how specific features work and how to implement them.
+- [KYC Flows](https://www.kycflows.com) - Free collection of dated screenshots comparing embedded-wallet and KYC sign-up flows and vendor pricing.
 
 ## Conferences
 
