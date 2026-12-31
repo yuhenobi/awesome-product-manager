@@ -529,6 +529,7 @@ A product manager is a professional role that is responsible for the development
 - [Usertesting.com](https://www.usertesting.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Amplitude](https://amplitude.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [A7s Analytics (A7s.ai)](https://a7s.ai/?from=awesome-product-manager&utm_source=awesome-product-manager) - Privacy-first web and AI-traffic analytics with a lightweight (<2 KB) tracker, AI crawler/GEO visibility, Search Console insights, and a remote MCP server; free tier covers up to 5 sites and 100K human pageviews/month (no credit card), with native Stripe, Creem, Waffo, and Dodo Payments revenue attribution on paid plans.
+- [Appcanto](https://appcanto.com/en) - Unified App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue analytics, payout calendar, ASO ranks, and a 21-tool Remote MCP server for solo app developers.
 
 #### Leads
 
