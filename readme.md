@@ -487,6 +487,7 @@ A product manager is a professional role that is responsible for the development
 - [UXpressia](https://uxpressia.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Smaply](https://www.smaply.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
 - [Milkymap](https://milkymap.com/?from=awesome-product-manager&utm_source=awesome-product-manager)
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs synced with GitHub, Linear, and Jira.
 
 #### Mindmaps
 
